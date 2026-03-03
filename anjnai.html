@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anjani Wedding Photography | Capturing Forever</title>
+<meta name="description" content="Anjani Wedding Photography - Weddings, portraits and celebrations captured with elegance.">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat', sans-serif;
+    background:#0f0f0f;
+    color:#f5f5f5;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(8px);
+    z-index:1000;
+}
+
+nav h2{
+    font-family:'Playfair Display', serif;
+    color:#d4af37;
+    letter-spacing:2px;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#ccc;
+    font-size:14px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#d4af37;
+}
+
+.hero{
+    height:100vh;
+    background:url('https://images.unsplash.com/photo-1520854221256-17451cc331bf') center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{
+    font-family:'Playfair Display', serif;
+    font-size:70px;
+    color:#fff;
+}
+
+.hero p{
+    margin-top:15px;
+    letter-spacing:4px;
+    color:#d4af37;
+}
+
+section{
+    padding:100px 60px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-family:'Playfair Display', serif;
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.section-title span{
+    color:#d4af37;
+    letter-spacing:4px;
+    font-size:14px;
+}
+
+.portfolio-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.portfolio-item{
+    position:relative;
+    overflow:hidden;
+}
+
+.portfolio-item img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    transition:0.6s;
+}
+
+.portfolio-item:hover img{
+    transform:scale(1.1);
+}
+
+.about{
+    background:#1a1a1a;
+    text-align:center;
+    line-height:1.8;
+    max-width:800px;
+    margin:auto;
+}
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:60px 20px;
+    border-top:1px solid #222;
+}
+
+footer h3{
+    font-family:'Playfair Display', serif;
+    color:#d4af37;
+    margin-bottom:10px;
+}
+
+footer p{
+    color:#aaa;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Anjani Wedding Photography</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Anjani Wedding Photography</h1>
+        <p>WEDDINGS · PORTRAITS · CELEBRATIONS</p>
+    </div>
+</section>
+
+<section id="portfolio">
+    <div class="section-title">
+        <span>Our Work</span>
+        <h2>Portfolio</h2>
+    </div>
+    <div class="portfolio-grid">
+        <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552" alt="">
+        </div>
+        <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1505852679233-d9fd70aff56d" alt="">
+        </div>
+        <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486" alt="">
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="section-title">
+        <span>About Us</span>
+        <h2>Our Story</h2>
+    </div>
+    <div class="about">
+        <p>
+            At Anjani Wedding Photography, we capture emotions, traditions, and timeless beauty.
+            From grand weddings to intimate portraits, our goal is to transform your memories
+            into everlasting art.
+        </p>
+    </div>
+</section>
+
+<footer id="contact">
+    <h3>Anjani Wedding Photography</h3>
+    <p>Email: contact@anjaniweddingphotography.com</p>
+    <p>Phone: +91 98498 43723</p>
+    <p>© 2026 Anjani Wedding Photography. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
